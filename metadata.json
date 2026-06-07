@@ -1,0 +1,6 @@
+{
+  "name": "Cult.fit",
+  "description": "Premium fitness brand app featuring immersive workouts grid, active cult pass selectors, interactive trackers, and real-time class scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
